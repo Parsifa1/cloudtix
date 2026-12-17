@@ -5,11 +5,11 @@
 }:
 stdenvNoCC.mkDerivation rec {
   pname = "fonts";
-  version = "1ea92c38088fd30ddcf7d263ead735cbac0fb6aa";
+  version = "828cdd3dc52fba5904a6407d9ffecb9995ee0e9c";
 
   src = fetchurl {
     url = "https://github.com/Parsifa1/Fonts/archive/${version}.tar.gz";
-    hash = "sha256-8DVykRVN1FL6Rtbwn25Zp5IY6X9WkT5ZGrGCxI5dm7U=";
+    hash = "sha256-qf79lGLfXKNMOWaetfKCoCVVoTO7F8I/ZbioSbhMGd0=";
   };
 
   installPhase = ''
